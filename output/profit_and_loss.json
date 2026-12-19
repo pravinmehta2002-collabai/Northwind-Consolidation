@@ -1,0 +1,402 @@
+{
+    "statement": "Draft consolidated profit and loss",
+    "period": "FY2024",
+    "presentation_currency": "GBP",
+    "status": "DRAFT_NOT_FINAL",
+    "revenue_gbp": "30704204.71",
+    "expenses_gbp": "27646810.06",
+    "draft_profit_gbp": "3057394.65",
+    "accounts": [
+        {
+            "account_code": "4100",
+            "account_name": "Revenue",
+            "account_type": "Revenue",
+            "amount_gbp": "30203422.23",
+            "source_rows": [
+                {
+                    "account_code": "4100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "18"
+                },
+                {
+                    "account_code": "4000",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "16"
+                },
+                {
+                    "account_code": "IN-REV",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "14"
+                }
+            ],
+            "source_row_count": 3
+        },
+        {
+            "account_code": "4200",
+            "account_name": "Intercompany management fee income",
+            "account_type": "Revenue",
+            "amount_gbp": "500782.47",
+            "source_rows": [
+                {
+                    "account_code": "4200",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "19"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "5100",
+            "account_name": "Cost of sales",
+            "account_type": "Expense",
+            "amount_gbp": "16329849.83",
+            "source_rows": [
+                {
+                    "account_code": "5100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "20"
+                },
+                {
+                    "account_code": "5000",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "17"
+                },
+                {
+                    "account_code": "IN-COGS",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "15"
+                },
+                {
+                    "account_code": "5100",
+                    "entity_id": "US",
+                    "journal_id": "JE-004",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-004-L1"
+                },
+                {
+                    "account_code": "IN-COGS",
+                    "entity_id": "IN",
+                    "journal_id": "JE-015",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-015-L1"
+                }
+            ],
+            "source_row_count": 5
+        },
+        {
+            "account_code": "6100",
+            "account_name": "Staff costs",
+            "account_type": "Expense",
+            "amount_gbp": "5674578.58",
+            "source_rows": [
+                {
+                    "account_code": "6100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "21"
+                },
+                {
+                    "account_code": "7000",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "18"
+                },
+                {
+                    "account_code": "7000",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "19"
+                },
+                {
+                    "account_code": "IN-EMP",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "16"
+                },
+                {
+                    "account_code": "6100",
+                    "entity_id": "US",
+                    "journal_id": "JE-001",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-001-L1"
+                },
+                {
+                    "account_code": "IN-EMP",
+                    "entity_id": "IN",
+                    "journal_id": "JE-013",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-013-L1"
+                }
+            ],
+            "source_row_count": 6
+        },
+        {
+            "account_code": "6200",
+            "account_name": "Rent and occupancy",
+            "account_type": "Expense",
+            "amount_gbp": "854406.87",
+            "source_rows": [
+                {
+                    "account_code": "6200",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "22"
+                },
+                {
+                    "account_code": "7100",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "20"
+                },
+                {
+                    "account_code": "IN-RENT",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "17"
+                },
+                {
+                    "account_code": "7100",
+                    "entity_id": "UK",
+                    "journal_id": "JE-010",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-010-L2"
+                }
+            ],
+            "source_row_count": 4
+        },
+        {
+            "account_code": "6300",
+            "account_name": "Intercompany management fees",
+            "account_type": "Expense",
+            "amount_gbp": "490707.72",
+            "source_rows": [
+                {
+                    "account_code": "8210",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "22"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "6400",
+            "account_name": "Depreciation",
+            "account_type": "Expense",
+            "amount_gbp": "1093528.59",
+            "source_rows": [
+                {
+                    "account_code": "6400",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "23"
+                },
+                {
+                    "account_code": "8000",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "21"
+                },
+                {
+                    "account_code": "IN-DEP",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "18"
+                },
+                {
+                    "account_code": "6400",
+                    "entity_id": "US",
+                    "journal_id": "JE-002",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-002-L1"
+                },
+                {
+                    "account_code": "8000",
+                    "entity_id": "UK",
+                    "journal_id": "JE-008",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-008-L1"
+                },
+                {
+                    "account_code": "IN-DEP",
+                    "entity_id": "IN",
+                    "journal_id": "JE-020",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-020-L1"
+                }
+            ],
+            "source_row_count": 6
+        },
+        {
+            "account_code": "6500",
+            "account_name": "Other operating expenses",
+            "account_type": "Expense",
+            "amount_gbp": "1767926.00",
+            "source_rows": [
+                {
+                    "account_code": "6500",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "24"
+                },
+                {
+                    "account_code": "7500",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "23"
+                },
+                {
+                    "account_code": "IN-OTH",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "19"
+                },
+                {
+                    "account_code": "6500",
+                    "entity_id": "US",
+                    "journal_id": "JE-003",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-003-L1"
+                },
+                {
+                    "account_code": "7500",
+                    "entity_id": "UK",
+                    "journal_id": "JE-007",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-007-L1"
+                },
+                {
+                    "account_code": "7500",
+                    "entity_id": "UK",
+                    "journal_id": "JE-009",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-009-L2"
+                },
+                {
+                    "account_code": "7500",
+                    "entity_id": "UK",
+                    "journal_id": "JE-011",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-011-L1"
+                },
+                {
+                    "account_code": "IN-OTH",
+                    "entity_id": "IN",
+                    "journal_id": "JE-012",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-012-L1"
+                },
+                {
+                    "account_code": "IN-OTH",
+                    "entity_id": "IN",
+                    "journal_id": "JE-015",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-015-L2"
+                }
+            ],
+            "source_row_count": 9
+        },
+        {
+            "account_code": "7100",
+            "account_name": "Finance costs",
+            "account_type": "Expense",
+            "amount_gbp": "330266.92",
+            "source_rows": [
+                {
+                    "account_code": "7100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "25"
+                },
+                {
+                    "account_code": "IN-FIN",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "20"
+                },
+                {
+                    "account_code": "7100",
+                    "entity_id": "US",
+                    "journal_id": "JE-005",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-005-L1"
+                },
+                {
+                    "account_code": "IN-FIN",
+                    "entity_id": "IN",
+                    "journal_id": "JE-018",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-018-L1"
+                }
+            ],
+            "source_row_count": 4
+        },
+        {
+            "account_code": "8100",
+            "account_name": "Income tax expense",
+            "account_type": "Expense",
+            "amount_gbp": "1105545.55",
+            "source_rows": [
+                {
+                    "account_code": "8100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "26"
+                },
+                {
+                    "account_code": "9500",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "24"
+                },
+                {
+                    "account_code": "IN-TXE",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "21"
+                }
+            ],
+            "source_row_count": 3
+        }
+    ],
+    "limitations": [
+        "Proposed consolidation journals are not approved or posted.",
+        "Intercompany management fee elimination remains review-required.",
+        "The intercompany FX residual and UK payable remeasurement remain proposed adjustments.",
+        "The unmatched USD 10,160 intercompany invoice remains unresolved.",
+        "This draft profit is not a final group profit figure."
+    ]
+}

@@ -1,0 +1,35 @@
+[
+    {
+        "issue_id": "DQ-SUBLEDGER-003",
+        "source_file": "tb_uk.csv",
+        "record_reference": "UK:1100",
+        "category": "SUBLEDGER_CONTROL_MISMATCH",
+        "severity": "MEDIUM",
+        "status": "REVIEW_REQUIRED",
+        "description": "Accounts receivable (trade) mismatch for UK in GBP. Trial balance: 1985000.00, subledger: 1940000.00, difference: 45000.00.",
+        "recommended_action": "Investigate the difference against detailed subledger transactions and control-account postings. Do not post an adjustment without supporting evidence.",
+        "evidence": "TB=1985000.00; Subledger=1940000.00; Difference=45000.00"
+    },
+    {
+        "issue_id": "DQ-SUBLEDGER-004",
+        "source_file": "tb_uk.csv",
+        "record_reference": "UK:2100",
+        "category": "SUBLEDGER_CONTROL_MISMATCH",
+        "severity": "MEDIUM",
+        "status": "REVIEW_REQUIRED",
+        "description": "Accounts payable (trade) mismatch for UK in GBP. Trial balance: 1210000.00, subledger: 1165000.00, difference: 45000.00.",
+        "recommended_action": "Investigate the difference against detailed subledger transactions and control-account postings. Do not post an adjustment without supporting evidence.",
+        "evidence": "TB=1210000.00; Subledger=1165000.00; Difference=45000.00"
+    },
+    {
+        "issue_id": "DQ-IC-INV-US-2291",
+        "source_file": "intercompany.csv",
+        "record_reference": "INV-US-2291",
+        "category": "MISSING_COUNTERPARTY_RECORD",
+        "severity": "HIGH",
+        "status": "REVIEW_REQUIRED",
+        "description": "Invoice INV-US-2291 appears in the US register but has no corresponding UK record.",
+        "recommended_action": "Obtain invoice, service receipt and cut-off evidence from both entities. Do not create an accrual or elimination adjustment without supporting evidence and approval.",
+        "evidence": "Document amount: 10160.00 USD; document date: 2024-12-31."
+    }
+]

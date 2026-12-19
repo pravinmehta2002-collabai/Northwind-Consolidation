@@ -1,0 +1,189 @@
+{
+    "manifest_version": "1.0",
+    "generated_at_utc": "2026-12-19T09:15:18.603725+00:00",
+    "reporting_year": 2024,
+    "presentation_currency": "GBP",
+    "workflow_status": "CONSOLIDATION_REVIEW_REQUIRED",
+    "posting_status": "NO_JOURNALS_POSTED",
+    "accounting_approval_claimed": false,
+    "source_file_count": 15,
+    "source_files": [
+        {
+            "file": "entities.csv",
+            "size_bytes": 345,
+            "sha256": "c474d8bb1cd95ce975cbb2c8dae7bea76954dd8ff204efc0f7bfbdec8f335743",
+            "source_key": "entities"
+        },
+        {
+            "file": "tb_us.csv",
+            "size_bytes": 1112,
+            "sha256": "e1b3ed76c35aaeb81d36644e22f0a7c4d2a80be8b29f8fbf452f1e80440e7fc6",
+            "source_key": "tb_us"
+        },
+        {
+            "file": "tb_uk.csv",
+            "size_bytes": 1010,
+            "sha256": "335b077fee8729f6911b88d9464b2ee756fd4a6fe902e012a9036e94a733dd9e",
+            "source_key": "tb_uk"
+        },
+        {
+            "file": "tb_in.csv",
+            "size_bytes": 1104,
+            "sha256": "b2c7a041efcf202c7fb8b7d80a7c0d5b56d552f8edd8c6ec8c055f64be4d4bd3",
+            "source_key": "tb_in"
+        },
+        {
+            "file": "in_pl_monthly.csv",
+            "size_bytes": 3615,
+            "sha256": "a41458d3e4110bb0c020c6b87255142b7f6557d34a552257f78ac0b83d69f114",
+            "source_key": "india_monthly_pl"
+        },
+        {
+            "file": "group_coa.csv",
+            "size_bytes": 1742,
+            "sha256": "9484fd2f378a52c6575c321b81027928fa947feb2f1ba4c783add224e29e41ed",
+            "source_key": "group_coa"
+        },
+        {
+            "file": "map_uk.csv",
+            "size_bytes": 683,
+            "sha256": "a51daff86d60e7592b806940c9ccfb77e677da61e3fdabc45608cbebbc8073bf",
+            "source_key": "uk_mapping"
+        },
+        {
+            "file": "map_in.csv",
+            "size_bytes": 703,
+            "sha256": "8f7a34717d0b9970835e98d5464aa6d3b2b7eaa1f3208dc16863b55dce44cc09",
+            "source_key": "india_mapping"
+        },
+        {
+            "file": "fx_rates.csv",
+            "size_bytes": 661,
+            "sha256": "6711b1c39e80abc7aa7d92db52005c737bbc4bf77855936df2984be4a30f7323",
+            "source_key": "fx_rates"
+        },
+        {
+            "file": "intercompany.csv",
+            "size_bytes": 769,
+            "sha256": "75da721ad652a0c90ee52cefe023ac0098c49185b6242a6debc5c42cc3e23b5a",
+            "source_key": "intercompany"
+        },
+        {
+            "file": "subledger_controls.csv",
+            "size_bytes": 390,
+            "sha256": "24bc88bc66e750fcc683e03a3d56cfa74765d8704bc4161c681cc9fa8613e2f9",
+            "source_key": "subledger_controls"
+        },
+        {
+            "file": "prior_year_group.csv",
+            "size_bytes": 353,
+            "sha256": "270478b6ab91eed0bc0be672cde548f860efaef53afd45f88453a686ef2d7be9",
+            "source_key": "prior_year_group"
+        },
+        {
+            "file": "adjustments.json",
+            "size_bytes": 8851,
+            "sha256": "79425ab26afef47ae65fa980530b32d4b1625d28f5fff2de25da4884753ab2a0",
+            "source_key": "adjustments"
+        },
+        {
+            "file": "acquisition_note.md",
+            "size_bytes": 773,
+            "sha256": "4f22f310c58a4403c99c1de91b482f568181d5277e4c476205f7a6a9f9a90b0e",
+            "source_key": "acquisition_note"
+        },
+        {
+            "file": "group_policies.md",
+            "size_bytes": 1745,
+            "sha256": "00888e755e03b2b275bb9b77b5e71916a26b2a23cfda4dffd1dbd47447cc05d4",
+            "source_key": "accounting_policies"
+        }
+    ],
+    "output_file_count": 15,
+    "output_files": [
+        {
+            "file": "consolidated_tb.csv",
+            "size_bytes": 15025,
+            "sha256": "0e075d7e3c769d0fcd7682e9358e3416ac76d0e8226d807bbef6b134adbbc3f2"
+        },
+        {
+            "file": "eliminations.csv",
+            "size_bytes": 5038,
+            "sha256": "70eed145ac80d2e962abf46026c4e7f4d752d93eb2a2fe8ce60482588e4c2e49"
+        },
+        {
+            "file": "draft_group_trial_balance.csv",
+            "size_bytes": 15025,
+            "sha256": "0e075d7e3c769d0fcd7682e9358e3416ac76d0e8226d807bbef6b134adbbc3f2"
+        },
+        {
+            "file": "translated_entity_trial_balance.csv",
+            "size_bytes": 17070,
+            "sha256": "7d3ce3588a11fa78edba649b4121b441200387599502144f7e39f42848f847a9"
+        },
+        {
+            "file": "translation_exceptions.csv",
+            "size_bytes": 1553,
+            "sha256": "1c4b12e44a9b24fff7234e446812e8a156b33032f3e12dc02cc6f4f21bd51a0f"
+        },
+        {
+            "file": "proposed_consolidation_journals.csv",
+            "size_bytes": 5038,
+            "sha256": "70eed145ac80d2e962abf46026c4e7f4d752d93eb2a2fe8ce60482588e4c2e49"
+        },
+        {
+            "file": "translation_reconciliation.csv",
+            "size_bytes": 732,
+            "sha256": "7befdcb3455fb8e840810e1116aa6cfb11cedf10f9ac6bc6d7bc985a9f01d1ce"
+        },
+        {
+            "file": "india_acquisition_fctr.json",
+            "size_bytes": 7084,
+            "sha256": "a1dc70bc5a17355263ca9ea8aaa64d67cff6fd9eda538177f8087f8f06bcd75e"
+        },
+        {
+            "file": "profit_and_loss.json",
+            "size_bytes": 14415,
+            "sha256": "bc2d62b3f386f9bd8242f63d27e6ce6fc7eda7c35a4e7719a31a460a2a0eecd3"
+        },
+        {
+            "file": "balance_sheet.json",
+            "size_bytes": 18900,
+            "sha256": "47fc2f50ca8214f41f855fdc27a5e95854d61002b0a54d633a16bf1bbf98c7f5"
+        },
+        {
+            "file": "changes_in_equity.json",
+            "size_bytes": 3967,
+            "sha256": "1fca71d90ffb000bc7f9f31a95123f5b38b1df35acd69a746698ef9c2f2c69c3"
+        },
+        {
+            "file": "control_figures_psm.json",
+            "size_bytes": 2902,
+            "sha256": "e372db0e53482eb1c173c576c4440da140557e8b4194255294e3060d706c7cce"
+        },
+        {
+            "file": "consolidation_data_quality_issues.json",
+            "size_bytes": 1995,
+            "sha256": "4f42dcea6aba993d5f83b0646ad082337edd9079f01b411032c0b8b1d2f677ff"
+        },
+        {
+            "file": "issues.json",
+            "size_bytes": 8146,
+            "sha256": "b16ebecaa5eac59988c89b98c84d0be8298c77afe33a3e14267fe088e6ff6985"
+        },
+        {
+            "file": "consolidation_review_summary.md",
+            "size_bytes": 1701,
+            "sha256": "6b87a3d46b76337f4b09655c5984b5c2ab84489f991bf0d649999ea0489ef26a"
+        }
+    ],
+    "record_counts": {
+        "adjusted_trial_balance_rows": 98,
+        "translated_trial_balance_rows": 98,
+        "translation_exception_rows": 5,
+        "validation_clear_journals_included": 15,
+        "proposed_journals": 4,
+        "proposed_journal_lines": 12,
+        "data_quality_issues": 3
+    }
+}

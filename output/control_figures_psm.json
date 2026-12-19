@@ -1,0 +1,70 @@
+{
+    "group_revenue": {
+        "value_gbp": null,
+        "draft_pre_elimination_gbp": "30704204.71",
+        "reason": "Final group revenue is not established because proposed eliminations and unresolved mapping issues remain unapproved."
+    },
+    "group_profit": {
+        "value_gbp": null,
+        "draft_pre_final_adjustments_gbp": "3057394.65",
+        "reason": "Draft profit excludes final approved consolidation adjustments and unresolved exceptions."
+    },
+    "profit_owners": {
+        "value_gbp": null,
+        "india_component_gbp": "243432.25",
+        "reason": "Final group profit attributable to owners is not established."
+    },
+    "profit_nci": {
+        "value_gbp": null,
+        "india_component_gbp": "60858.06",
+        "reason": "Final group profit attributable to NCI is not established."
+    },
+    "nci_closing": {
+        "value_gbp": null,
+        "india_component_gbp": "1325107.53",
+        "reason": "India-only calculated closing NCI; acquisition and related movements remain unapproved."
+    },
+    "goodwill_closing": {
+        "value_gbp": null,
+        "india_component_gbp": "1375815.08",
+        "reason": "India-only translated closing goodwill; not a verified final group goodwill balance."
+    },
+    "translation_reserve_movement": {
+        "value_gbp": null,
+        "india_parent_fctr_gbp": "-110780.13",
+        "india_nci_fctr_gbp": "-21708.82",
+        "reason": "India FCTR components only; full group translation reserve movement is not established."
+    },
+    "total_assets": {
+        "value_gbp": null,
+        "draft_gbp": "35327449.44",
+        "reason": "Draft translated balance excludes unresolved translation exceptions and unposted consolidation journals."
+    },
+    "total_equity": {
+        "value_gbp": null,
+        "draft_gbp": "2641510.00",
+        "reason": "Draft translated equity excludes complete acquisition, NCI and translation reserve movements."
+    },
+    "intercompany_difference": {
+        "matched_invoice_usd": "629840.00",
+        "unmatched_invoice_usd": "10160.00",
+        "pnl_elimination_residual_gbp": "2124.83",
+        "uk_payable_remeasurement_gbp": "11957.88",
+        "uk_ar_subledger_mismatch_gbp": "45000.00",
+        "uk_ap_subledger_mismatch_gbp": "45000.00",
+        "reason": "These are separate reconciliation causes and must not be added together as one net intercompany difference."
+    },
+    "sgd_bank_gbp": {
+        "value_gbp": null,
+        "source_amount_sgd": "40000.00",
+        "reason": "GBP/SGD closing rate is unavailable; translation is blocked."
+    },
+    "journals": {
+        "posted": 0,
+        "rejected": 2,
+        "held_for_review": 3,
+        "validation_clear_not_formally_approved": 15,
+        "proposed_consolidation_journals": 4,
+        "proposed_consolidation_journal_lines": 12
+    }
+}

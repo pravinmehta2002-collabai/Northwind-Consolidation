@@ -1,0 +1,532 @@
+{
+    "statement": "Draft consolidated balance sheet",
+    "period": "FY2024",
+    "presentation_currency": "GBP",
+    "status": "DRAFT_NOT_FINAL",
+    "assets_gbp": "35327449.44",
+    "liabilities_gbp": "10439837.52",
+    "equity_gbp": "2641510.00",
+    "balance_difference_gbp": "22246101.92",
+    "accounts": [
+        {
+            "account_code": "1100",
+            "account_name": "Cash and cash equivalents",
+            "account_type": "Asset",
+            "balance_gbp": "7810225.90",
+            "source_rows": [
+                {
+                    "account_code": "1100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "2"
+                },
+                {
+                    "account_code": "1200",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "2"
+                },
+                {
+                    "account_code": "1210",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "3"
+                },
+                {
+                    "account_code": "IN-BNK-01",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "2"
+                }
+            ],
+            "source_row_count": 4
+        },
+        {
+            "account_code": "1200",
+            "account_name": "Trade receivables",
+            "account_type": "Asset",
+            "balance_gbp": "6665436.66",
+            "source_rows": [
+                {
+                    "account_code": "1200",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "3"
+                },
+                {
+                    "account_code": "1100",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "4"
+                },
+                {
+                    "account_code": "IN-AR",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "3"
+                },
+                {
+                    "account_code": "1100",
+                    "entity_id": "UK",
+                    "journal_id": "JE-011",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-011-L2"
+                }
+            ],
+            "source_row_count": 4
+        },
+        {
+            "account_code": "1250",
+            "account_name": "Intercompany receivables",
+            "account_type": "Asset",
+            "balance_gbp": "510774.14",
+            "source_rows": [
+                {
+                    "account_code": "1250",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "4"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "1300",
+            "account_name": "Inventory",
+            "account_type": "Asset",
+            "balance_gbp": "3218502.18",
+            "source_rows": [
+                {
+                    "account_code": "1300",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "5"
+                },
+                {
+                    "account_code": "1001",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "5"
+                },
+                {
+                    "account_code": "IN-INV",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "4"
+                },
+                {
+                    "account_code": "1300",
+                    "entity_id": "US",
+                    "journal_id": "JE-004",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-004-L2"
+                }
+            ],
+            "source_row_count": 4
+        },
+        {
+            "account_code": "1400",
+            "account_name": "Prepayments",
+            "account_type": "Asset",
+            "balance_gbp": "497942.01",
+            "source_rows": [
+                {
+                    "account_code": "1400",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "6"
+                },
+                {
+                    "account_code": "1103",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "6"
+                },
+                {
+                    "account_code": "IN-PRE",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "7"
+                },
+                {
+                    "account_code": "1400",
+                    "entity_id": "US",
+                    "journal_id": "JE-003",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-003-L2"
+                },
+                {
+                    "account_code": "1103",
+                    "entity_id": "UK",
+                    "journal_id": "JE-010",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-010-L1"
+                }
+            ],
+            "source_row_count": 5
+        },
+        {
+            "account_code": "1500",
+            "account_name": "Property, plant and equipment - cost",
+            "account_type": "Asset",
+            "balance_gbp": "13174020.23",
+            "source_rows": [
+                {
+                    "account_code": "1500",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "7"
+                },
+                {
+                    "account_code": "0030",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "7"
+                },
+                {
+                    "account_code": "IN-PPE",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "5"
+                }
+            ],
+            "source_row_count": 3
+        },
+        {
+            "account_code": "1510",
+            "account_name": "Property, plant and equipment - accumulated depreciation",
+            "account_type": "Asset",
+            "balance_gbp": "-4166669.11",
+            "source_rows": [
+                {
+                    "account_code": "1510",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "8"
+                },
+                {
+                    "account_code": "0031",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "8"
+                },
+                {
+                    "account_code": "IN-ACD",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "6"
+                },
+                {
+                    "account_code": "1510",
+                    "entity_id": "US",
+                    "journal_id": "JE-002",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-002-L2"
+                },
+                {
+                    "account_code": "0031",
+                    "entity_id": "UK",
+                    "journal_id": "JE-008",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-008-L2"
+                },
+                {
+                    "account_code": "IN-ACD",
+                    "entity_id": "IN",
+                    "journal_id": "JE-020",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-020-L2"
+                }
+            ],
+            "source_row_count": 6
+        },
+        {
+            "account_code": "1600",
+            "account_name": "Investments in subsidiaries",
+            "account_type": "Asset",
+            "balance_gbp": "1013567.44",
+            "source_rows": [
+                {
+                    "account_code": "1600",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "9"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "1610",
+            "account_name": "Investments in subsidiaries - India",
+            "account_type": "Asset",
+            "balance_gbp": "6603649.98",
+            "source_rows": [
+                {
+                    "account_code": "1610",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "10"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "2100",
+            "account_name": "Trade payables",
+            "account_type": "Liability",
+            "balance_gbp": "4104779.23",
+            "source_rows": [
+                {
+                    "account_code": "2100",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "11"
+                },
+                {
+                    "account_code": "2100",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "9"
+                },
+                {
+                    "account_code": "IN-AP",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "8"
+                }
+            ],
+            "source_row_count": 3
+        },
+        {
+            "account_code": "2150",
+            "account_name": "Intercompany payables",
+            "account_type": "Liability",
+            "balance_gbp": "490707.72",
+            "source_rows": [
+                {
+                    "account_code": "2150",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "10"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "2200",
+            "account_name": "Accruals",
+            "account_type": "Liability",
+            "balance_gbp": "859226.34",
+            "source_rows": [
+                {
+                    "account_code": "2200",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "12"
+                },
+                {
+                    "account_code": "2109",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "11"
+                },
+                {
+                    "account_code": "IN-ACR",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "9"
+                },
+                {
+                    "account_code": "2200",
+                    "entity_id": "US",
+                    "journal_id": "JE-001",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-001-L2"
+                },
+                {
+                    "account_code": "2200",
+                    "entity_id": "US",
+                    "journal_id": "JE-005",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-005-L2"
+                },
+                {
+                    "account_code": "2109",
+                    "entity_id": "UK",
+                    "journal_id": "JE-007",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-007-L2"
+                },
+                {
+                    "account_code": "2109",
+                    "entity_id": "UK",
+                    "journal_id": "JE-009",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-009-L1"
+                },
+                {
+                    "account_code": "IN-ACR",
+                    "entity_id": "IN",
+                    "journal_id": "JE-012",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-012-L2"
+                },
+                {
+                    "account_code": "IN-ACR",
+                    "entity_id": "IN",
+                    "journal_id": "JE-013",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-013-L2"
+                },
+                {
+                    "account_code": "IN-ACR",
+                    "entity_id": "IN",
+                    "journal_id": "JE-018",
+                    "source_file": "adjustments.json",
+                    "source_row": "JE-018-L2"
+                }
+            ],
+            "source_row_count": 10
+        },
+        {
+            "account_code": "2300",
+            "account_name": "Deferred income",
+            "account_type": "Liability",
+            "balance_gbp": "303272.15",
+            "source_rows": [
+                {
+                    "account_code": "2300",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "13"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "2400",
+            "account_name": "Income tax payable",
+            "account_type": "Liability",
+            "balance_gbp": "770007.16",
+            "source_rows": [
+                {
+                    "account_code": "2400",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "14"
+                },
+                {
+                    "account_code": "2202",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "13"
+                },
+                {
+                    "account_code": "IN-TAX",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "10"
+                }
+            ],
+            "source_row_count": 3
+        },
+        {
+            "account_code": "2500",
+            "account_name": "Borrowings",
+            "account_type": "Liability",
+            "balance_gbp": "3911844.93",
+            "source_rows": [
+                {
+                    "account_code": "2500",
+                    "entity_id": "US",
+                    "journal_id": null,
+                    "source_file": "tb_us.csv",
+                    "source_row": "15"
+                },
+                {
+                    "account_code": "IN-TL",
+                    "entity_id": "IN",
+                    "journal_id": null,
+                    "source_file": "tb_in.csv",
+                    "source_row": "11"
+                }
+            ],
+            "source_row_count": 2
+        },
+        {
+            "account_code": "3100",
+            "account_name": "Share capital",
+            "account_type": "Equity",
+            "balance_gbp": "1000000.00",
+            "source_rows": [
+                {
+                    "account_code": "3000",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "14"
+                }
+            ],
+            "source_row_count": 1
+        },
+        {
+            "account_code": "3200",
+            "account_name": "Retained earnings",
+            "account_type": "Equity",
+            "balance_gbp": "1641510.00",
+            "source_rows": [
+                {
+                    "account_code": "3200",
+                    "entity_id": "UK",
+                    "journal_id": null,
+                    "source_file": "tb_uk.csv",
+                    "source_row": "15"
+                }
+            ],
+            "source_row_count": 1
+        }
+    ],
+    "limitations": [
+        "The draft group trial balance excludes untranslated and blocked rows.",
+        "Goodwill and non-controlling interest closing balances are not fully reflected in this draft trial balance.",
+        "Historical equity translation rates remain unresolved.",
+        "The UK deferred income mapping issue remains blocked.",
+        "The UK SGD bank balance cannot be translated without a closing exchange rate.",
+        "Proposed consolidation journals have not been approved or posted.",
+        "The India investment balance requires reconciliation.",
+        "This draft balance sheet is not a final or balanced group statement."
+    ]
+}

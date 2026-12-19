@@ -1,0 +1,4 @@
+entity_id,translated_rows,historical_review_rows,blocked_mapping_rows,blocked_fx_rows,translated_debit_gbp,translated_credit_gbp,translated_difference_gbp,historical_equity_source_debit,historical_equity_source_credit,blocked_mapping_source_debit,blocked_mapping_source_credit,blocked_fx_source_debit,blocked_fx_source_credit,reconciliation_status
+IN,28,2,0,0,16894729.03539767806524143997,10740470.30090284285719514103,-6154258.73449483520804629894,0,660000000.00,0,0,0,0,EXCEPTIONS_REPORTED
+UK,32,0,1,0,15816917.72,15636917.72,-180000.00,0,0,0,180000.00,0,0,EXCEPTIONS_REPORTED
+US,33,2,0,0,34668728.69341436577253714715,21814280.15641958517086379231,-12854448.53699478060167335484,0.00,16069373.43,0,0,0,0,EXCEPTIONS_REPORTED

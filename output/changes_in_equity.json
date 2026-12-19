@@ -1,0 +1,95 @@
+{
+    "statement": "Draft consolidated statement of changes in equity",
+    "period": "FY2024",
+    "presentation_currency": "GBP",
+    "status": "DRAFT_NOT_FINAL",
+    "opening_group_equity_gbp": "14267097.93",
+    "movements": [
+        {
+            "type": "OPENING_BALANCE",
+            "account_code": "3100",
+            "account_name": "Share capital",
+            "amount_gbp": "1250000.00",
+            "status": "SOURCE_OPENING_BALANCE",
+            "source_file": "prior_year_group.csv",
+            "as_of": "2023-12-31"
+        },
+        {
+            "type": "OPENING_BALANCE",
+            "account_code": "3200",
+            "account_name": "Retained earnings",
+            "amount_gbp": "12604747.93",
+            "status": "SOURCE_OPENING_BALANCE",
+            "source_file": "prior_year_group.csv",
+            "as_of": "2023-12-31"
+        },
+        {
+            "type": "OPENING_BALANCE",
+            "account_code": "3300",
+            "account_name": "Translation reserve",
+            "amount_gbp": "412350.00",
+            "status": "SOURCE_OPENING_BALANCE",
+            "source_file": "prior_year_group.csv",
+            "as_of": "2023-12-31"
+        },
+        {
+            "type": "OPENING_BALANCE",
+            "account_code": "3400",
+            "account_name": "Non-controlling interest",
+            "amount_gbp": "0.00",
+            "status": "SOURCE_OPENING_BALANCE",
+            "source_file": "prior_year_group.csv",
+            "as_of": "2023-12-31"
+        },
+        {
+            "type": "PROPOSED_ACQUISITION_MOVEMENT",
+            "account_code": "3400",
+            "account_name": "Non-controlling interest",
+            "amount_gbp": "1285958.29",
+            "status": "REVIEW_REQUIRED_NOT_POSTED",
+            "source_file": "acquisition_note.md",
+            "source_reference": "CON-IND-ACQ-001-L5"
+        },
+        {
+            "type": "POST_ACQUISITION_PROFIT",
+            "account_code": "3200",
+            "account_name": "Retained earnings attributable to owners",
+            "amount_gbp": "243432.25",
+            "status": "VALIDATION_CLEAR_NOT_FORMALLY_APPROVED",
+            "source_reference": "India post-acquisition profit; 80% parent share"
+        },
+        {
+            "type": "POST_ACQUISITION_PROFIT",
+            "account_code": "3400",
+            "account_name": "Non-controlling interest",
+            "amount_gbp": "60858.06",
+            "status": "VALIDATION_CLEAR_NOT_FORMALLY_APPROVED",
+            "source_reference": "India post-acquisition profit; 20% NCI share"
+        },
+        {
+            "type": "FOREIGN_CURRENCY_TRANSLATION",
+            "account_code": "3300",
+            "account_name": "Translation reserve attributable to owners",
+            "amount_gbp": "-110780.13",
+            "status": "VALIDATION_CLEAR_NOT_FORMALLY_APPROVED",
+            "source_reference": "India parent FCTR"
+        },
+        {
+            "type": "FOREIGN_CURRENCY_TRANSLATION",
+            "account_code": "3400",
+            "account_name": "NCI share of translation difference",
+            "amount_gbp": "-21708.82",
+            "status": "VALIDATION_CLEAR_NOT_FORMALLY_APPROVED",
+            "source_reference": "India NCI FCTR"
+        }
+    ],
+    "closing_group_equity_gbp": null,
+    "closing_group_equity_reason": "Final group closing equity cannot be established until proposed journals, unresolved translation exceptions, and group profit attribution are reviewed and approved.",
+    "limitations": [
+        "India acquisition-date NCI is proposed and not posted.",
+        "India post-acquisition profit allocation is not formally approved.",
+        "India FCTR movements are not formally approved.",
+        "India movements are components, not a complete group equity reconciliation.",
+        "Closing group equity is therefore not reported as a final figure."
+    ]
+}
