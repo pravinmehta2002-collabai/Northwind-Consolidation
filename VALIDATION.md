@@ -129,20 +129,48 @@ The prototype therefore produces a draft review pack, not final approved consoli
 
 ## 7. AI-assisted development corrections
 
-AI assistance was used during development. Errors and unsuitable suggestions were reviewed against source data, accounting requirements, executable tests and generated outputs.
+AI assistance was used during development for code generation, debugging and implementation guidance. AI-generated suggestions were not treated as automatically correct. Errors were checked against executable behaviour, source code and generated outputs.
 
-The final submission must identify at least three genuine AI-tool mistakes, explain their impact, and reference the actual commits that corrected them.
+The following three genuine implementation mistakes were identified in the original development conversations.
 
-**This section is not yet complete.** The original conversation transcripts must be checked to establish the exact mistakes and the corresponding corrective changes. Git commit hashes must be added only after the relevant commits have actually been created and verified.
+### 7.1 Verified implementation mistakes
 
-| Item | Mistake and impact | Verified correction | Commit reference |
+| No. | AI-assisted development mistake | Impact | Correction |
 |---|---|---|---|
-| 1 | Pending transcript verification | Pending | Pending |
-| 2 | Pending transcript verification | Pending | Pending |
-| 3 | Pending transcript verification | Pending | Pending |
-| 4 | An outdated console message inaccurately described the data-quality register refresh. | Console message was updated to describe the workflow accurately. | Pending |
+| 1 | `fx_engine.py` was missing the `pandas` import while returning a DataFrame. | The foreign-currency remeasurement function raised a `NameError` when it attempted to use `pd.DataFrame`. | Added the missing `import pandas as pd` statement and subsequently verified the module's execution. |
+| 2 | `acquisition_accounting.py` was missing the `pandas` import while using `pd.DataFrame` in a function annotation. | Importing the acquisition accounting module raised a `NameError`. | Added the missing pandas import and subsequently verified that the module imported successfully. |
+| 3 | `build_india_acquisition_elimination()` in `consolidation_engine.py` referenced an undefined variable, `eliminated_source_rows_text`. | The India acquisition elimination function could not reliably construct its source-row lineage. | Replaced the undefined reference with the existing `source_rows_by_account[account]` mapping. Subsequent output checks confirmed source-row references in the proposed elimination entries. |
 
-Do not treat this table as evidence of four independently verified AI mistakes until the original transcripts and code history have been reviewed.
+The relevant original conversation records are included in the transcript package:
+- `Assignment Project Review (8)`
+- `Assignment Project Review (13)`
+- `Assignment Project Review (29)`
+
+### 7.2 Additional AI analysis correction
+
+During a later review, an initial AI analysis incorrectly treated the manifest's `data_quality_issues` count of 3 as inconsistent with the 12 records in the input-inspection register.
+
+Inspection of the report-generation logic established that these counts represented different scopes:
+- 3 workflow-generated consolidation exceptions in `consolidation_data_quality_issues.json`.
+- 12 input-inspection issues in the separate input-inspection register.
+
+The distinction was documented in this report to prevent the two validation scopes from being confused.
+
+### 7.3 Git history limitation
+
+The three implementation corrections were made before Git version control was initialized for this project. Consequently, the repository does not contain separate historical corrective commits for those individual fixes.
+
+The current repository begins with the initial project commit, which contains the corrected implementation. No historical corrective commit IDs are claimed or fabricated.
+
+This means the implementation corrections are supported by the original conversation records and the final source-code and execution checks, but the assignment's requirement for separate corrective Git commit references cannot be fully demonstrated.
+
+### 7.4 Evidence and verification
+
+The corrections were assessed using the original development conversations, subsequent source-code inspection and the final executable validation results.
+
+The final validation suite contains 28 passing tests. Journal balance, account mapping, output-integrity and source-row traceability checks provide additional evidence for the final implementation.
+
+The transcript records preserve the debugging process, including the original failures and subsequent corrections.
 
 ## 8. Overall validation conclusion
 
