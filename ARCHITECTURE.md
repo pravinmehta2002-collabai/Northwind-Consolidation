@@ -119,6 +119,8 @@ Proposed consolidation adjustments remain review items. Human reviewers must inv
 
 The current prototype does not implement automatic journal approval or posting.
 
+AI-assisted development errors were treated as implementation defects rather than accepted outputs. Reported errors were reproduced, traced to the affected code, corrected and followed by targeted execution or validation checks. The `AI_ERROR_EVIDENCE_REVIEW.md` document records three evidenced implementation defects and their corrections, with links to the corresponding development transcripts. Because these corrections predated Git initialization, separate corrective commit identifiers are not claimed.
+
 ## 7. Audit traceability
 
 The reporting outputs preserve source-row lineage wherever available.

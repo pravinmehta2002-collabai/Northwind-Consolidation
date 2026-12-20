@@ -28,26 +28,21 @@ Dependencies are specified in `requirements.txt`.
 
 Northwind-Consolidation/
 ├── input_original/
-│   └── data/                  # Original assignment source files
+│   └── data/                  # 15 original assignment source files
 ├── src/                       # Python consolidation modules
-│   ├── consolidation_workflow.py
-│   ├── consolidation_engine.py
-│   ├── report_generator.py
-│   └── ...                    # Supporting modules
 ├── tests/                     # Automated regression tests
 ├── docs/
 │   ├── CONSOLIDATION_ACCOUNTING_MEMO.md
 │   └── VALIDATION_PLAN.md
 ├── output/                    # Generated financial and audit reports
 ├── Northwind_Transcript_Package/
-│   ├── transcripts/             # 37 Markdown transcripts + 3 original PDFs
-│   ├── AI_ERROR_EVIDENCE_REVIEW.md
-│   └── transcripts/README.md
-├── Northwind_Transcript_Package.zip  # Complete transcript archive   
-├── ARCHITECTURE.md
-├── DECISIONS.md
-├── VALIDATION.md
-├── REFLECTION.md
+│   ├── transcripts/
+│   │   ├── 37 Markdown conversation transcripts
+│   │   ├── 3 original PDF conversation records
+│   │   └── README.md
+│   └── AI_ERROR_EVIDENCE_REVIEW.md
+├── Northwind_Transcript_Package.zip
+├── extract_transcripts.py
 ├── inspect_inputs.py
 ├── inspect_mappings.py
 ├── inspect_schema.py
@@ -55,6 +50,10 @@ Northwind-Consolidation/
 ├── inspect_adjusted_balances.py
 ├── verify_journal_balances.py
 ├── verify_journal_mapping.py
+├── ARCHITECTURE.md
+├── DECISIONS.md
+├── VALIDATION.md
+├── REFLECTION.md
 ├── requirements.txt
 ├── README.md
 └── .gitignore

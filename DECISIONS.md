@@ -1,4 +1,4 @@
-# DECISIONS.md
+﻿# DECISIONS.md
 
 # Northwind Group FY2024 Consolidation — Key Decisions
 
@@ -178,5 +178,3 @@ The prototype prioritizes:
 6. Honest reporting of incomplete or unresolved balances.
 
 No accounting figure is treated as final merely because the software successfully generated it.
-
-**Document status:** Initial decision record. Historical AI suggestion wording and adoption evidence must be checked against the original unedited development transcripts before final submission.
