@@ -43,7 +43,7 @@ Northwind-Consolidation/
 │   ├── transcripts/             # 37 Markdown transcripts + 3 original PDFs
 │   ├── AI_ERROR_EVIDENCE_REVIEW.md
 │   └── transcripts/README.md
-├── Northwind_Transcript_Package.zip  # Complete transcript archive    # Complete transcript archive
+├── Northwind_Transcript_Package.zip  # Complete transcript archive   
 ├── ARCHITECTURE.md
 ├── DECISIONS.md
 ├── VALIDATION.md
