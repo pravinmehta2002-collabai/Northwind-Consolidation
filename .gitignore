@@ -27,3 +27,8 @@ htmlcov/
 # Operating system
 .DS_Store
 Thumbs.db
+# Original transcript source archive (local only)
+transcript_sources/
+
+# Original transcript source archive (local only)
+transcript_sources/

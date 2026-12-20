@@ -39,7 +39,11 @@ Northwind-Consolidation/
 │   ├── CONSOLIDATION_ACCOUNTING_MEMO.md
 │   └── VALIDATION_PLAN.md
 ├── output/                    # Generated financial and audit reports
-├── transcripts/               # Original AI session transcripts
+├── Northwind_Transcript_Package/
+│   ├── transcripts/             # 37 Markdown transcripts + 3 original PDFs
+│   ├── AI_ERROR_EVIDENCE_REVIEW.md
+│   └── transcripts/README.md
+├── Northwind_Transcript_Package.zip  # Complete transcript archive    # Complete transcript archive
 ├── ARCHITECTURE.md
 ├── DECISIONS.md
 ├── VALIDATION.md
@@ -180,3 +184,14 @@ Unresolved items are retained as review exceptions rather than silently correcte
 **`NO_JOURNALS_POSTED`**
 
 The project automates source processing, validation, selected accounting calculations and preparation of review outputs. Final accounting approval and resolution of outstanding exceptions remain necessary before a complete consolidation can be issued.
+
+## AI development transcripts
+
+The complete AI-assisted development conversation records are provided in:
+
+- `Northwind_Transcript_Package.zip`
+- `Northwind_Transcript_Package/transcripts/`
+
+The package contains 37 Markdown conversation transcripts, three original PDF conversation records (Reviews 38–40), and an AI implementation error evidence review.
+
+The transcripts preserve the available exported conversation text. Non-text attachment contents are represented by references where the original export does not contain the underlying binary data.
